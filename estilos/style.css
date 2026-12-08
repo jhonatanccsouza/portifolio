@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* 
   Variáveis para cores:
   --fundo-principal
@@ -7,3 +8,11 @@
   --destaque-inverso
   --fundo-card
 */
+
+body {
+  background-color: gray;
+}
+
+h1 {
+  color: blue;
+}
