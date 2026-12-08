@@ -1,5 +1,18 @@
 const botao = document.getElementById('botao-tema');
 const body = document.body;
+const homeLink = document.getElementById("homeLink")
+let atualSection = 0;
+
+function updateHome(){
+  if(atualSection == 0){
+    homeLink.setAttribute('href', "#video")
+    return;
+  } else if (atualSection == 457){
+    homeLink.setAttribute('href', "#ficha")
+  }
+
+  homeLink.setAttribute("href", "#ficha")
+}
 
 // Persistência do tema
 const temasalvo = localStorage.getItem('tema');
@@ -31,6 +44,8 @@ navLinks.forEach(link => {
     if (target) {
       const headerHeight = document.querySelector('header').offsetHeight;
       const targetPosition = target.offsetTop - headerHeight - 20;
+      atualSection = targetPosition
+      updateHome()
       window.scrollTo({
         top: targetPosition,
         behavior: 'smooth'
