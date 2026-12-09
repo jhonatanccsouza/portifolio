@@ -4,7 +4,10 @@ const homeLink = document.getElementById("homeLink")
 let atualSection = 0;
 
 function updateHome(){
-  if(atualSection == 0){
+  if(window.innerWidth >= 768){
+    homeLink.setAttribute("href", "#video")
+    return;
+  }else if(atualSection == 0){
     homeLink.setAttribute('href', "#video")
     return;
   } else if (atualSection == 457){
