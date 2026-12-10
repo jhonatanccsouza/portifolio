@@ -56,3 +56,18 @@ navLinks.forEach(link => {
     }
   });
 });
+
+let modalCertificado = document.getElementById("modal-certificado")
+
+function mostrarCertificado(path){
+  let certificado = `<img src="${path}" alt="CERTIFICADO">`
+  let sectionCertificado = document.querySelector('#modal-certificado section.certificado')
+
+  modalCertificado.style.display = "flex";
+  modalCertificado.style.backgroundColor = "rgba(0, 0, 0, 0.658)";
+  sectionCertificado.innerHTML = certificado
+}
+
+modalCertificado.addEventListener("click", () => {
+  modalCertificado.style.display = "none";
+})
